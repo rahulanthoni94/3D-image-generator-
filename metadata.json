@@ -1,0 +1,7 @@
+{
+  "name": "3D GenAI Scanner",
+  "description": "Generate realistic 3D models using 6-angle smartphone photography and AI reconstruction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
